@@ -1,0 +1,13 @@
+[project]
+name = "fin-hallucination-checker"
+version = "0.0.1"
+description = "Can a small on-prem yes/no classifier catch wrong figures in LLM-written risk commentary as well as an LLM judge, at a fraction of the cost?"
+requires-python = ">=3.10"
+dependencies = []
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]
