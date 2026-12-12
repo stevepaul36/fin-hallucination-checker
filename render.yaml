@@ -1,0 +1,6 @@
+services:
+  - type: web
+    runtime: static
+    name: fin-hallucination-checker
+    buildCommand: echo "static"
+    staticPublishPath: ./site
